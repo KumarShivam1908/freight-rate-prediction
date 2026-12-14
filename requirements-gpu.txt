@@ -1,0 +1,9 @@
+# GPU environment: needs an NVIDIA GPU with a recent driver (tested on Python 3.14).
+#   conda create -n gpu python=3.14 pip
+#   conda activate gpu
+#   python -m pip install -r requirements-gpu.txt
+#   python check_gpu.py
+-r requirements.txt
+catboost>=1.2,<2
+scipy>=1.11,<2
+xgboost>=2.1,<4
