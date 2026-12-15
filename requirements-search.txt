@@ -1,0 +1,7 @@
+# Only for the hyperparameter searches in challengers.py. The notebooks don't need these.
+-r requirements.txt
+optuna>=4,<6
+wandb>=0.17
+torch>=2.4
+tabm>=0.0.3
+rtdl_num_embeddings>=0.0.12
