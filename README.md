@@ -6,7 +6,9 @@ Predict the posted price of truckloads in November–December 2025, learning fro
 
 ## Where to start
 
-Each phase has a notebook with the code and evidence, and a PDF report that explains it in plain words.
+Read `submission/Freight_Rate_Report.pdf` first. It covers the whole project in eight pages.
+
+For more detail, each phase has a notebook with the code and evidence, and a PDF report that explains it in plain words.
 
 | Phase | Notebook | Report | Main result |
 |---|---|---|---|
@@ -53,7 +55,7 @@ To run without a Weights & Biases account, set the environment variable `WANDB_M
 | `freight_model.py` | The final model |
 | `challengers.py` | LightGBM, TabM and their hyperparameter search |
 | `score.py` | Spotter's script, unchanged. It checks the format of a submission and draws the December chart |
-| `submission/` | The predictions, and the December chart made by `score.py` |
+| `submission/` | The overall report, the predictions, and the December chart made by `score.py` |
 | `results/` | Every trial of the searches |
 | `data/` | The raw files. `data/processed/` is created by `Preprocessing.ipynb` |
 | `figures/` | Charts saved by the notebooks |
