@@ -2,3 +2,5 @@ __pycache__/
 .ipynb_checkpoints/
 wandb/
 scorer_results/
+data/processed/
+figures/
